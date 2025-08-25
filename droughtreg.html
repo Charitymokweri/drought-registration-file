@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Local Farmer's Drought Relief Registration</title>
+    <link rel="stylesheet" href="droughtreg.css" />
+  </head>
+  <body>
+    <h1>Drought Resilience Checklist - Water Management</h1>
+
+    <form>
+      <!--Facility Name-->
+      <label for="facility">Facility Name</label>
+      <input type="text" id="facility" name="facility" required /> <br /><br />
+
+      <!--County-->
+      <label for="county">County:</label>
+      <select name="county" id="county" required>
+        <option value="turkana">Turkana</option>
+        <option value="marsabit">Marsabit</option>
+      </select>
+      <br /><br />
+
+      <!--Water Quality Monitoring Plan-->
+      <p>Do you have a water quality monitoring plan for human consumption?</p>
+      <input
+        type="radio"
+        id="monitorYes"
+        name="waterMonitoring"
+        value="yes"
+        required
+      />
+      <label for="monitorYes">Yes</label>
+      <input type="radio" id="monitorNo" name="waterMonitoring" value="no" />
+      <label for="monitorNo">No</label> <br /><br />
+
+      <!--Water safety plan-->
+      <label for="safetyPlan">
+        Describe your water safety plan (max 200 characters):</label
+      >
+      <br />
+
+      <textarea name="safetyplan" id="safetyplan" maxlength="200"></textarea>
+      <br /><br />
+
+      <!--Date of last Inspection-->
+      <label for="inspectionDate">Date of Last inspection</label>
+      <input type="date" id="inspectionDate" name="inspectionDate" required />
+      <br /><br />
+
+      <!--Contact Email-->
+      <label for="email">Contact Email</label>
+      <input type="email" id="email" name="email" required />
+      <br /><br />
+
+      <!--Contact Phone-->
+      <label for="phone">Contact Phone (Kenyan format)</label>
+      <input type="tel" id="phone" name="phone" pattern="" />
+    </form>
+
+    <button>Submit</button>
+  </body>
+</html>
